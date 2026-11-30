@@ -1,4 +1,4 @@
-![Tests](https://img.shields.io/badge/Tests-12%20Passed-brightgreen)
+
 
 # Credit Card Fraud Detection
 
@@ -8,6 +8,7 @@
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Application-red)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.7.2-orange)
+![Tests](https://img.shields.io/badge/Tests-12%20Passed-brightgreen)
 
 ## Overview
 
